@@ -180,7 +180,7 @@ $$
 巨觀儲能定義為加權工作點偏差勢能：
 
 $$
-H_M(\mathbf{x}) = \frac{1}{2} (\mathbf{x} - \mathbf{x}^*)^T M (\mathbf{x} - \mathbf{x}^*)
+H_M(\mathbf{x}) = \frac{1}{2} (\mathbf{x} - \mathbf{x}^{\star})^T M (\mathbf{x} - \mathbf{x}^{\star})
 $$
 
 其中慣性權重矩陣 $M$ 滿足：
