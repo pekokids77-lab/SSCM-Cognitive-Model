@@ -1,15 +1,17 @@
-# Spin Sphere Cognitive Model (SSCM v3.0)
+# Cognitive Manifold Dynamics (CMD / SSCM v3.0)
 ### Technical Standard & Cognitive Architecture Specification
 
 **Architect**: Meridian Lee  
-**Version**: v3.0.0 (Technical Standard) 
-
+**Version**: v3.0.0 (Technical Standard)  
 **License**: MIT License / Creative Commons CC-BY-4.0  
 
 ---
 
+> **Lineage & Transition Note**  
+> 本框架前身為「自旋球體認知模型（Spin Sphere Cognitive Model, SSCM）」。自本版本起，架構全面昇華至微分流形與細胞層拓撲層次，正式定名為 **Cognitive Manifold Dynamics (CMD)**。原模型中的「自旋與張力球體幾何」視為本動力學在具象三維空間中的特例投影與直覺心智模型。
+
 > **【核心定義 / One-Sentence Ontology】**  
-> **Spin Sphere Cognitive Model (SSCM)** 是一個結合非平衡態熱力學、拓撲幾何與控制理論的非歐認知架構。它將心智狀態建模為「自旋球體」，透過貫穿南北極的雙螺旋吸引子軸心與赤道輸出介面，將外部法向碰撞壓力轉化為切向自旋角動量，為意識自旋、範式轉移、模型偽造與極限崩解提供嚴格的幾何控制論解釋。
+> **Cognitive Manifold Dynamics (CMD / SSCM)** 是一個結合非平衡態熱力學、拓撲幾何與控制理論的非歐認知架構。它將心智狀態建模為流形上的「自旋結構」，透過貫穿南北極的雙螺旋吸引子軸心與赤道輸出介面，將外部法向碰撞壓力轉化為切向自旋角動量，為意識自旋、範式轉移、模型偽造與極限崩解提供嚴格的幾何控制論解釋。
 
 ---
 
