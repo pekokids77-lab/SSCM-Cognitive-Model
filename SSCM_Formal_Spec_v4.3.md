@@ -1,23 +1,24 @@
-# Spin Sphere Cognitive Model (SSCM v4.3 - Mathematically Rigorous Edition)
+# Cognitive Manifold Dynamics (CMD v4.3 - Mathematically Rigorous Edition)
 ### 細胞層拓撲、耗散端口哈密頓流與混成控制架構形式規格書
 
-- **原始架構師**：Meridian Lee
-- **形式化審查與重構**：Formal Math Audit Working Group
-- **版本號**：v4.3-revised (Cellular Sheaf-Laplacian & dPHS Edition)
-- **授權協議**：MIT License / CC-BY-4.0
+- *原始架構師*：Meridian Lee
+- *形式化審查與重構*：Formal Math Audit Working Group
+- *版本號*：v4.3-revised (Cellular Sheaf-Laplacian & dPHS Edition)
+- *授權協議*：MIT License / CC-BY-4.0
 
 ---
 
+> **Lineage & Architecture Note**  
+> 本規格書為 **Cognitive Manifold Dynamics (CMD)** 的頂級嚴格數學定本（前身為 SSCM v4.3）。本版本全面將心智狀態升維至高維流形 $\mathcal{M}$、細胞層拓撲（Sheaf-Laplacian）與耗散端口哈密頓系統（dPHS）。原模型中的「自旋球體、赤道介面與正交幾何」，在此均嚴格對應為微觀上鏈投影、辛/泊松幾何流場與邊界正向不變集合。
+
 ## 前言與重構說明
 
-本規格書為基於 SSCM v4.3 Specification 原始文獻進行兩輪嚴格形式數學審查（Formal Mathematical Audit）後的最終編纂定本。本版本保留了原模型的本體論核心與控制論直覺，並修正了下列關鍵數學缺陷：
-
-1. **消除空間型別混淆**：明確區分微觀 0-上鏈空間 $\mathcal{Z} = C^0(\mathcal{X}; \mathcal{F})$ 與巨觀 6 維觀測流形 $\mathcal{M}$，終結將 6 維向量直接乘入微觀 Sheaf Laplacian 的維度不匹配問題。
-2. **重構拓撲相態判據**：廢止跨空間的正交補公式，精確形式化 Phase I（全域相容截面）與 Phase III（偏角鎖死）的幾何條件。
-3. **建立邊界正向不變性**：導出耦合函數 $\sigma_1(\tilde{\theta}), \sigma_2(d)$ 的邊界歸零充要條件，確保軌跡嚴格維持於物理定義域內。
-4. **精確化 Lyapunov 穩定性**：識別出剛化極限處的寄生平衡點，補足吸引域 $\Omega_c$ 與幾乎全域漸近穩定性（Almost Global Asymptotic Stability）的嚴格證明。
-5. **形式化割截手術與混成自動機**：將 Phase X 提昇為嚴格的胞腔子複形拓撲割截（Topological Surgery）與最小二乘逆重置映射，並配置具備遲滯與停留時間約束的五相態轉移矩陣。
-
+本規格書為基於 CMD / SSCM v4.3 Specification 原始文獻進行兩輪嚴格形式數學審查（Formal Mathematical Audit）後的最終編纂定本。本版本保留了原模型的本體論核心與控制論直覺，並修正了下列關鍵數學缺陷：
+1. *消除空間型別混淆*：明確區分微觀 0-上鏈空間 $Z = C^0(X; \mathcal{F})$ 與巨觀 6 維觀測流形 $\mathcal{M}$，終結將 6 維向量直接乘入微觀 Sheaf Laplacian 的維度不匹配問題。
+2. *重構拓撲相態判據*：廢止跨空間的正交補公式，精確形式化 Phase I（全域相容截面）與 Phase III（偏角鎖死）的幾何條件。
+3. *建立邊界正向不變性*：導出耦合函數 $\sigma_1(\tilde{\theta}), \sigma_2(d)$ 的邊界歸零充要條件，確保軌跡嚴格維持於物理定義域內。
+4. *精確化 Lyapunov 穩定性*：識別出剛化極限處的寄生平衡點，補足吸引域 $\Omega_c$ 與幾乎全域漸近穩定性（Almost Global Asymptotic Stability）的嚴格證明。
+5. *形式化割截手術與混成自動機*：將 Phase X 提昇為嚴格的胞腔子複形拓撲割截（Topological Surgery）與最小二乘逆重置映射，並配置具備遲滯與停留時間約束的五相態轉移矩陣。
 ---
 
 ## 第零章 符號系統與公理體系
